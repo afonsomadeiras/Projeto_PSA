@@ -3,5 +3,5 @@ Adoro esta disciplina fantastica
 
 
 ## Autor
-Afonso Madeiras
-Mariana Reduto
+- Afonso Madeiras
+- Mariana Reduto
