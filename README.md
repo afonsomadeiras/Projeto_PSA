@@ -6,7 +6,8 @@ Adoro esta disciplina fantastica
 - Afonso Madeiras
 - Mariana Reduto
 
-# Ideia do Projeto
+## Ideia do Projeto
+- Auditoria rápida de servidor
 
-
-# Objetivo
+## Objetivo
+- Cria um relatório em Markdown ou com uso de CPU/RAM/disco, portas abertas, serviços ativos, atualizações pendentes e certificados SSL a expirar.
