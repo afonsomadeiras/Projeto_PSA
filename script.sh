@@ -16,3 +16,15 @@ echo "Utilizador: $utilizador"
 echo "Data: $data"
 echo "Kernel: $kernel"
 echo "Versão do Bash: $BASH_VERSION"
+
+pasta="relatorios"
+
+# exemplo para verificar o comando da pasta
+if [ -d "$pasta" ]
+then
+ echo "A pasta $pasta existe"
+ else
+  mkdir "$pasta"
+  echo "Pasta criada"
+  fi
+   
