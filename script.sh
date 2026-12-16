@@ -10,3 +10,9 @@ servidor=$HOSTNAME
 utilizador=$USER
 data=$(data +%Y-%m-%d)
 kernel=$(uname -r)
+
+echo "Nome do servidor: $servidor"
+echo "Utilizador: $utilizador"
+echo "Data: $data"
+echo "Kernel: $kernel"
+echo "Versão do Bash: $BASH_VERSION"
