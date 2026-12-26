@@ -36,3 +36,11 @@ else
     echo "Erro ao criar a pasta"
     exit 1
 fi
+
+#como criar um ficheiro
+relatorio="$pasta/relatorio_$data.md"
+
+echo "# Auditoria rapida de servidor" > "$relatorio"
+echo "" >> "$relatorio"
+echo "Autores: Afonso Madeiras e Mariana Reduto" >> "$relatorio"
+echo "Data: $data" >> "$relatorio"
