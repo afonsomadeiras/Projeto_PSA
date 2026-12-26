@@ -28,3 +28,11 @@ then
   echo "Pasta criada"
   fi
    
+# verificar se a pasta foi criada
+if [ -d "$pasta" ]
+then
+    echo "Pasta pronta a utilizar"
+else
+    echo "Erro ao criar a pasta"
+    exit 1
+fi
