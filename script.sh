@@ -44,3 +44,12 @@ echo "# Auditoria rapida de servidor" > "$relatorio"
 echo "" >> "$relatorio"
 echo "Autores: Afonso Madeiras e Mariana Reduto" >> "$relatorio"
 echo "Data: $data" >> "$relatorio"
+
+# verifiquei que o ficheiro existe
+if [ -f "$relatorio" ]
+then
+    echo "Relatorio criado"
+else
+    echo "Erro ao criar o relatorio"
+    exit 1
+fi
