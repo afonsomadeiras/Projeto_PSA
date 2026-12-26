@@ -53,3 +53,9 @@ else
     echo "Erro ao criar o relatorio"
     exit 1
 fi
+
+echo "" >> "$relatorio"
+echo "## Informacoes do servidor" >> "$relatorio"
+echo "Servidor: $servidor" >> "$relatorio"
+echo "Utilizador: $utilizador" >> "$relatorio"
+echo "Kernel: $kernel" >> "$relatorio"
