@@ -87,3 +87,20 @@ fi
 echo "A verificar o espaco em disco"
 
 disco=$(df -h)
+
+echo "$disco"
+
+# testar se existem resultados
+if [ -z "$disco" ]
+then
+    echo "Erro ao verificar o disco"
+else
+    echo "Disco verificado"
+
+    # guardar as informacoes
+    echo "" >> "$relatorio"
+    echo "## Espaco em disco" >> "$relatorio"
+    echo '```' >> "$relatorio"
+    echo "$disco" >> "$relatorio"
+    echo '```' >> "$relatorio"
+fi
