@@ -59,3 +59,11 @@ echo "## Informacoes do servidor" >> "$relatorio"
 echo "Servidor: $servidor" >> "$relatorio"
 echo "Utilizador: $utilizador" >> "$relatorio"
 echo "Kernel: $kernel" >> "$relatorio"
+
+# verificar a memoria RAM
+echo "A vrerificar a memoria RAM"
+
+memoria=$(free -h)
+
+
+echo "$memoria"
