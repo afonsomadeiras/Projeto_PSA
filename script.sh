@@ -82,3 +82,8 @@ else
     echo "$memoria" >> "$relatorio"
     echo '```' >> "$relatorio"
 fi
+
+# exemplo de como verificar o espaco em disco
+echo "A verificar o espaco em disco"
+
+disco=$(df -h)
