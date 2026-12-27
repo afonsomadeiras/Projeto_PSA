@@ -67,3 +67,10 @@ memoria=$(free -h)
 
 
 echo "$memoria"
+
+# verificar se a variavel esta vazia
+if [ -z "$memoria" ]
+then
+    echo "Nao foi possivel obter a memoria RAM"
+else
+    echo "Memoria RAM verificada"
