@@ -74,3 +74,11 @@ then
     echo "Nao foi possivel obter a memoria RAM"
 else
     echo "Memoria RAM verificada"
+
+# guardar o resultado no relatorio
+    echo "" >> "$relatorio"
+    echo "## Memoria RAM" >> "$relatorio"
+    echo '```' >> "$relatorio"
+    echo "$memoria" >> "$relatorio"
+    echo '```' >> "$relatorio"
+fi
