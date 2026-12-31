@@ -130,25 +130,3 @@ else
     echo '```' >> "$relatorio"
     echo "Quantidade de entradas: $quantidade" >> "$relatorio"
 fi
-
-# contador
-count=0
-
-# ciclo for
-for file in "$pasta"/*.md
-do
-    # verificar se o ficheiro existe
-    if [ -f "$file" ]
-    then
-        # obter o tamanho do ficheiro
-        size=$(stat -c%s "$file")
-
-        echo "Nome: $file"
-        echo "Tamanho: $size bytes"
-
-        # aumentar o contador
-        count=$((count + 1))
-    fi
-done
-
-echo "Quantidade de relatorios: $count"
