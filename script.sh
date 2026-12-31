@@ -109,3 +109,10 @@ fi
 echo "A verificar as portas abertas"
 
 portas=$(netstat -tulnp | grep -E ':[0-9]+')
+
+# verificar se existem resultados
+if [ -z "$portas" ]
+then
+    echo "Nao foram encontradas portas"
+else
+    echo "$portas"
