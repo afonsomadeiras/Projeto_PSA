@@ -132,3 +132,7 @@ else
 fi
 
 count=0
+
+# ciclo for
+for file in "$pasta"/*.md
+do
