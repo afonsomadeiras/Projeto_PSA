@@ -104,3 +104,8 @@ else
     echo "$disco" >> "$relatorio"
     echo '```' >> "$relatorio"
 fi
+
+# como verificar as portas abertas
+echo "A verificar as portas abertas"
+
+portas=$(netstat -tulnp | grep -E ':[0-9]+')
