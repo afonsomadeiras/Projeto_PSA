@@ -152,3 +152,27 @@ do
 done
 
 echo "Quantidade de relatorios: $count"
+
+# ler uma resposta
+resposta=""
+
+# repetir enquanto a resposta for invalida
+while [ "$resposta" != "s" ] && [ "$resposta" != "n" ]
+do
+    echo "Pretende visualizar o relatorio? (s/n)"
+    read resposta
+
+    if [ "$resposta" = "s" ]
+    then
+        cat "$relatorio"
+    elif [ "$resposta" = "n" ]
+    then
+        echo "Relatorio guardado"
+    else
+        echo "Resposta invalida"
+    fi
+done
+
+# mensagem final
+echo "Auditoria terminada"
+echo "Relatorio guardado em: $relatorio"
