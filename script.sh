@@ -130,3 +130,5 @@ else
     echo '```' >> "$relatorio"
     echo "Quantidade de entradas: $quantidade" >> "$relatorio"
 fi
+
+count=0
