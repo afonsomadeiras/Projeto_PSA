@@ -116,3 +116,17 @@ then
     echo "Nao foram encontradas portas"
 else
     echo "$portas"
+
+# contar as portas encontradas
+    quantidade=$(echo "$portas" | wc -l)
+
+    echo "Quantidade de entradas: $quantidade"
+
+    # guardar os resultados
+    echo "" >> "$relatorio"
+    echo "## Portas abertas" >> "$relatorio"
+    echo '```' >> "$relatorio"
+    echo "$portas" >> "$relatorio"
+    echo '```' >> "$relatorio"
+    echo "Quantidade de entradas: $quantidade" >> "$relatorio"
+fi
